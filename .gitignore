@@ -1,0 +1,28 @@
+# Dataset
+dataset/
+
+# Generated outputs
+generated_images/
+logs/
+checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+
+# Trained models
+*.h5
+*.keras
+*.ckpt
+*.pb
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
